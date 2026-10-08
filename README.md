@@ -26,6 +26,12 @@ Pre-final year Computer Science Engineering student focused on backend and full 
 
 ## Key Projects
 
+SGC REVIBE '26
+Tech Stack: React · Vite · Tailwind CSS · Framer Motion · React Router · Supabase · PostgreSQL · Vercel
+- Developed the official website and registration platform for REVIBE '26, a National Level Symposium supporting 13 technical & non-technical events.
+- Implemented event registration, payment tracking, unique registration confirmation, and role-based admin/coordinator dashboards.
+Repo Link: https://github.com/aasif-developer/revibe-2026.git
+
 SGC EXAGENT AI 2026  
 Tech Stack: React · Vite · Tailwind CSS · Framer Motion · React Router · Supabase · Vercel  
 - Official workshop registration and management platform for the SGC EXAGENT AI 2026 workshop, supporting 220+ registrations.  
