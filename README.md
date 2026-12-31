@@ -3,11 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://aasif-dev-portfolio.vercel.app/">
-    <img
-      src="https://img.shields.io/badge/🌐%20VISIT%20MY%20PORTFOLIO-FFFFFF?style=for-the-badge&logoColor=143A40"
-      height="55"
-    />
+  <a href="https://aasif-dev-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐%20EXPLORE%20MY%20PORTFOLIO%20↗-143A40?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF" />
   </a>
 </p>
 <p align="center">
